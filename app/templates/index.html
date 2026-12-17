@@ -3,12 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <title>Really Simple Notes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
 
     <h1>Welcome to the Really Simple Notes App!</h1>
 
     <p>{{ message }}</p>
+    
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <button onclick="showMessage()">Click Me!</button>
 
 </body>
 </html>
